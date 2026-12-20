@@ -1,7 +1,7 @@
 namespace office_cells;
 
 import std;
-import .internal.core;
+import .internal.office_cells_core;
 
 struct SparseSheet {
     count:     i64    = 0,
@@ -28,8 +28,8 @@ fn set_cell(sh: SparseSheet&, row: i64, col: i64, val: i64) -> CellResult {
     if row < 0 || row >= 1000 || col < 0 || col >= 1000 {
         return CellResult { ok: false, rc: 1, non_empty: sh.count };
     }
-    let k = core::cell_key(row, col);
-    let pos = core::find_key(sh.keys, sh.count, k);
+    let k = office_cells_core::cell_key(row, col);
+    let pos = office_cells_core::find_key(sh.keys, sh.count, k);
     if val == 0 {
         if pos >= 0 {
             let last = sh.count - 1;
