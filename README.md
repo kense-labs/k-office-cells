@@ -1,6 +1,6 @@
 # k-office-cells
 
-K1388 · 稀疏单元格模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1388 · 稀疏单元格模型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 稀疏工作表单元格存储模型，按 `(row, col)` 坐标键值写入或清空空单元，严格维护非空计数与容量上限。
 
@@ -11,7 +11,7 @@ K1388 · 稀疏单元格模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_cells;`：
 
 ```sh
-k add kense-labs/k-office-cells --version "^0.1.0"
+k add kense-labs/k-office-cells --version "^0.1.1"
 k lock
 k audit
 ```
